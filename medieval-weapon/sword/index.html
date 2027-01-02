@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>3D素材置き場</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=323e16df">
+</head><body class="shut" data-root="../../" data-dir="medieval-weapon/sword/" data-v="323e16df">
+<div id="lib">
+<header><a id="home" href="../../">3D素材置き場</a><input id="q" type="search" placeholder="名前で探す" aria-label="名前で探す"></header>
+<div id="wrap"><nav id="tree" aria-label="フォルダ"></nav>
+<main><div id="crumb"></div><div id="top"><h1 id="ttl"></h1><div id="size" class="seg" role="group" aria-label="画像の大きさ"><button data-n="s">小</button><button data-n="m">中</button><button data-n="l">大</button></div></div><p id="note" role="status" hidden></p><div id="body"></div></main></div>
+</div>
+<div id="vw" hidden>
+<div id="vhead"><button id="back">一覧へ戻る</button><b id="vname"></b><button id="vdl">ダウンロード</button><button id="showBtn" aria-expanded="false" aria-controls="panel">表示</button></div>
+<div id="stage">
+<canvas id="view" tabindex="0" aria-label="3Dの表示"></canvas>
+<div id="here" hidden></div><div id="help"></div><div id="vnote" role="status" hidden></div>
+<div id="floors" class="seg" hidden></div>
+<div id="stick" hidden aria-hidden="true"><i></i></div>
+<div id="bar"><div class="seg"><button id="orbit" aria-pressed="true">回して見る</button><button id="walk" aria-pressed="false">歩く</button></div><select id="spot" aria-label="移動する場所" hidden></select><select id="pick" aria-label="見せる物を選ぶ" hidden></select><button id="reset">最初の向き</button></div>
+<aside id="panel" hidden>
+<h2>描き方</h2><div class="seg" id="style"><button data-s="0" aria-pressed="true">色と線</button><button data-s="1" aria-pressed="false">線だけ</button><button data-s="2" aria-pressed="false">色だけ</button></div>
+<h2 id="aim">目安</h2><label><input type="checkbox" id="person">人物(身長165cm)</label><label id="autoL"><input type="checkbox" id="auto" checked>手前の壁を自動で隠す</label>
+<h2>見せる物</h2><div id="folders"></div></aside>
+<div id="load"><b id="loadT">読み込んでいます</b><div><i id="loadB"></i></div></div>
+</div><select id="model" hidden aria-hidden="true"></select>
+</div>
+<script src="../../assets/library.js?v=323e16df"></script>
+<script src="../../assets/three.min.js" defer></script>
+<script src="../../assets/viewer.js?v=323e16df" defer></script>
+</body></html>
